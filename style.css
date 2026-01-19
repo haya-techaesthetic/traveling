@@ -1,0 +1,327 @@
+
+/*.accueil-photos {
+  background-color: white;
+  padding: 80px;
+}*/
+
+.accueil-photos h2 {
+  color: #e69e20;
+  text-align: center;
+  margin-top: 120px;
+  margin-bottom: 50px;
+}
+
+/*.accueil-photos div {
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+  justify-content: center;
+  margin-bottom: 15px;
+}*/
+
+.accueil-introduction {
+  display: flex;
+  flex-direction: row;
+  max-width: 10O0px;
+  align-items: flex-start;
+  margin: auto;
+}
+
+.accueil-introduction h1 {
+  margin-bottom: 20px;
+}
+
+.accueil-introduction p {
+  margin-bottom: 30px;
+}
+
+.accueil-introduction div {
+  padding-right: 80px;
+}
+
+.section-contact h2 {
+  color: #e69e20;
+  text-align: center;
+  margin-bottom: 100px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  max-width: 1000px;
+  margin: 20px auto;/*en haut en bas */
+  color: white;
+}
+
+.form-nom-email {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+}
+
+.form-column {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+input,
+textarea {
+  padding: 15px;
+  border-radius: 3px;
+  border: none;
+}
+
+label {
+  margin-bottom: 10px;
+}
+
+input[type='submit'] {
+  width: 200px;
+  margin: auto;
+  margin-top: 30px;
+}
+
+@media screen and (max-width: 996px) {
+  .accueil-introduction {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .accueil-introduction div {
+    padding-right: 0;
+    text-align: center;
+    order: 2;
+  }
+
+  .accueil-introduction img {
+    order: 1;
+    margin-bottom: 20px;
+    width: 100%;
+  }
+
+  .accueil-photos {
+    padding: 20px;
+  }
+
+  .accueil-photos div {
+    flex-direction: column;
+  }
+
+  .section-contact {
+    padding: 50px 20px;
+  }
+
+  .form-nom-email {
+    flex-direction: column;
+    gap: 0;
+  }
+}
+
+
+* {
+  margin: 0;
+}
+
+body {
+  font-family: 'Manrope', sans-serif;
+  font-size: 1em;
+  background-color: rgb(36, 34, 34);
+}
+
+a {
+  color: #e69e20;
+  text-decoration: none;
+}
+
+em {
+  color: #e69e20;
+  font-style: normal;
+}
+
+h1 {
+  font-size: 3.5em;
+  color: #e69e20;
+  font-family: "Zalando Sans Expanded", sans-serif;
+  
+}
+
+h2 {
+  color: #e69e20;
+}
+
+p,
+li {
+  font-size: 1.1em;
+  color:#e7ca85;
+}
+
+header,
+footer {
+  background-color: rgb(19, 18, 18);
+  padding: 20px 50px;
+}
+
+.cta {
+  display: inline-block;
+  background: linear-gradient(#efad11, #e7ca85);
+  color: white;
+  border-radius: 50px;
+  padding: 20px 30px;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.cta:hover {
+  background: linear-gradient(#efad11, #e7ca85);
+  text-decoration: none;
+}
+
+.lien-icone {
+  margin-left: 30px;
+}
+
+.lien-icone:hover {
+  opacity: 0.5;
+}
+
+section {
+  padding: 80px;
+}
+
+footer,
+nav {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+
+nav a {
+  margin-left: 30px;
+}
+
+@media screen and (max-width: 996px) {
+  header nav {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  header nav img {
+    margin-bottom: 20px;
+  }
+
+  header,
+  footer {
+    padding: 20px 20px;
+  }
+
+  h1 {
+    font-size: 2em;
+  }
+
+  section {
+    padding: 50px 20px 50px 20px;
+  }
+
+  nav a {
+    margin-left: 10px;
+    margin-right: 10px;
+  }
+}
+
+
+.galerie {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+  gap: 0.75rem;
+  padding: 0.5rem;
+}
+
+.galerie img {
+  width: 100%;
+  aspect-ratio: 1 / 1;   /* carré = prend moins de place */
+  object-fit: cover;
+  border-radius: 0.4rem;
+}
+
+#logo {
+  width: 20rem;      /* ajuste ici */
+  max-width: 40%;   /* évite qu’il déborde sur petit écran */
+  height: auto;     /* garde les proportions */
+}
+
+.logiste {
+    text-align: left; 
+}
+#teamm {
+     width: 100rem;      /* ajuste ici */
+     max-width: 90%;   /* évite qu’il déborde sur petit écran RE VOIR SI TTOUT ESTT AJUSTABLE COMMESUR  */
+     height: auto;     /* garde les proportions */
+     
+}
+.wwa {
+  color: #e7ca85;
+
+}
+.sp {
+  color: #eea90a; 
+}
+
+.extra-light {
+  font-weight: 200; /*on pourrait mettre bold/ extra bold/ black de plus en plus gras */
+}
+/* body {
+    font-family: sans-serif;
+    margin: 0;  Vous ne connaissez pas encore cette propriété mais elle permet 
+    de s'assurer que nos éléments prennent bien toute la largeur de la page 
+
+.banniere {
+    padding: 100px; /* Vous ne connaissez pas encore cette propriété 
+    mais elle permet d'ajouter de l'espace dans notre élément
+    background-image: url('paysage.jpg');
+}
+
+h1 {
+    color: white;
+    text-align: center;
+}*/
+#op:hover {
+opacity: 0.5;
+}
+/*.banniere {
+  padding: 100px;
+  background-image: url("https://images.unsplash.com/photo-1569254994521-ddbb54af5ae8?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2012&q=80");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover; SI je veux faire une belle bannière photo centrer
+}*/
+/*des liens de contact, les mentions légales, la politique de confidentialité, etc.
+<thead>
+<tfoot>
+<tbody> c'est dans cet ordre qu'on écrit un tableau 
+l'attribut  colspan  permet de fusionner des colonnes : la fusion s'effectue horizontalement, 
+aussi bien sur les lignes d'en-tête que sur le contenu lui-même. 
+
+l'attribut  rowspan  permet de fusionner des lignes : là, deux lignes seront groupées entre elles. 
+La fusion s'effectuera verticalement.
+:required {
+    background-color:#F2A3BB;
+} pour colorer l'intérieur des champs*/
+
+
+
+table {
+border-collapse: collapse;
+margin: auto;
+}
+tr,td,th {
+  border: 1px solid burlywood;
+  color: #e69e20;
+  padding: 15px;
+}
